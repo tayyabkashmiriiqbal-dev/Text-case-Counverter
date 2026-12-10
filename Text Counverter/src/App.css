@@ -1,0 +1,65 @@
+/* Sahi tarika */
+.big {
+  background-color: lightgray;
+  padding: 20px;
+  text-align: center;
+  margin: 83px;
+}
+
+.para {
+  border: 2px solid black;
+  padding: 10px;
+  min-height: 20px;
+  width: 50%;
+  margin: 20px auto; 
+ overflow-wrap: break-word; 
+  word-break: break-word;
+}
+
+
+.big {
+  background-color: lightgray;
+  padding: 20px;
+  text-align: center;
+}
+
+.para {
+  border: 2px solid black; 
+  padding: 10px;          
+  min-height: 20px;
+  background-color: rgba(0, 0, 0, 0.308);        
+}
+.b1{
+  padding: 5px;
+  background-color: rgb(243, 222, 103);
+  border: none;
+}
+.b2{
+  padding: 5px;
+  background-color: rgb(243, 222, 103);
+  border: none;
+}
+.dono{
+  gap: 5px;
+}
+
+button {
+  margin: 10px 5px;
+  padding: 8px 15px;
+  background-color: #e8f5a2; 
+  color: rgb(97, 189, 97);           
+  border: none;
+  border-radius: 5px;      
+  cursor: pointer;
+  transition:0.1s;         
+}
+
+button:hover {
+  transform: scale(1.05);  
+}
+.inn{
+  padding: 9px;
+  width: 60%;
+font-weight: 700;
+font-size: larger;
+}
